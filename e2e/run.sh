@@ -68,7 +68,7 @@ echo "known exploited on the image: $n, after accepting $first: $(kev)"
 [ "$(kev)" -lt "$n" ] || fail "the exception did not hide $first"
 
 echo "--- the agent is unprivileged and the product's root filesystem is read-only"
-[ "$(docker inspect -f '{{.Config.User}}' e2e-agent)" = nonroot ] || fail "the agent runs as root"
+[ "$(docker inspect -f '{{.Config.User}}' e2e-agent)" = 65532 ] || fail "the agent does not run as nonroot (65532)"
 docker exec e2e-vulns /nodejs/bin/node -e "require('fs').writeFileSync('/app/x','x')" >/dev/null 2>&1 && fail "the product could write to its root filesystem"
 
 [ "${KEEP:-}" = "1" ] || cleanup
