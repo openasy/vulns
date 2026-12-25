@@ -55,6 +55,15 @@ jobs:
           curl -sf localhost:8080/ | grep -q '<div id="root">'
           docker logs smoke
 
+      # ADR 0027: no image goes out with a known serious vulnerability that has a fix.
+      - name: Look for known vulnerabilities
+        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
+        with:
+          image: vulns:ci
+          only-fixed: true
+          severity-cutoff: high
+          output-format: table
+
   # A host scanned by vulns-agent and an image SBOM from CI, matched with real vulnerability data (ADR 0029).
   e2e:
     runs-on: ubuntu-latest

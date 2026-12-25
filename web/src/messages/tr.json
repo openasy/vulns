@@ -244,6 +244,22 @@
     "everythingHereIsAlsoIn": "Buradaki her şey ayrıca şurada da var:"
   },
   "settingsPage": {
+    "account": {
+      "title": "Hesap",
+      "description": "Profiliniz, parolanız, iki adımlı doğrulama ve nerelerde oturum açık olduğu."
+    },
+    "members": {
+      "title": "Üyeler",
+      "description": "Kimler hangi rolle oturum açabilir. İzleyiciler her şeyi görür; düzenleyiciler ayrıca riskleri kabul eder ve tarama ister; yöneticiler ayrıca varlıkları siler ve zafiyet verisini yönetir, üyeleri ve token'ları yönetir."
+    },
+    "signin": {
+      "title": "Oturum açma",
+      "description": "OpenAsy Identity, Keycloak veya Microsoft Entra ID gibi, oturum açmakta kullanılabilen kimlik sağlayıcıları ve hangi gruplarının hangi rolü verdiği."
+    },
+    "tokens": {
+      "title": "API token'ları",
+      "description": "Betikler ve diğer ürünler için. Her token'ın tek bir rolü ve son kullanma tarihi vardır; gizli değer bir kez gösterilir."
+    },
     "adminsOnly": "Yalnızca yöneticiler",
     "askAnAdminOfThis": "Erişim için bu Vulnerabilities'in bir yöneticisine başvurun.",
     "signOut": "Çıkış yap"

@@ -1,0 +1,6 @@
+# Read by the vulnerability scan in CI (ADR 0027). Grype v0.124.0, the latest release, is built with a Go version and modules from
+# before these were fixed. Update it and delete these lines when its next release is out.
+ignore:
+  - vulnerability: GO-2026-7051
+    package:
+      location: /usr/local/bin/grype
